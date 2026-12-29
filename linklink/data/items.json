@@ -168,6 +168,7 @@
                 "Pokemon Crystal": ["HM01 Cut"],
                 "Pokemon Emerald": ["HM01 Cut"],
                 "Pokemon Red and Blue": ["HM01 Cut"],
+                "Pokemon Black and White": ["HM01 Cut"],
                 "Kingdom Hearts": ["Progressive Fire"],
                 "Kingdom Hearts 2": ["Fire Element"],
                 "Kingdom Hearts Birth by Sleep": ["Fire", "Fira", "Firaga"],
@@ -357,6 +358,7 @@
                 "Pokemon Crystal": ["Poke Flute", "HM02 Fly"],
                 "Pokemon Red and Blue": ["Poke Flute", "HM02 Fly"],
                 "Pokemon Emerald": ["HM02 Fly"],
+                "Pokemon Black and White": ["HM02 Fly", "GB Sounds", "Tidal Bell", "$Shuffle"],
                 "Kirby Nightmare in Dream Land": ["Mike"],
                 "Kirby Super Star": ["Mike"],
                 "Soul Blazer": ["Harp String"],
@@ -489,6 +491,7 @@
                 "Pokemon Crystal": ["HM04 Strength"],
                 "Pokemon Emerald": ["HM04 Strength"],
                 "Pokemon Red and Blue": ["HM04 Strength"],
+                "Pokemon Black and White": ["HM04 Strength"],
                 "Kingdom Hearts": ["Progressive Gravity"],
                 "Kingdom Hearts Birth by Sleep": ["Zero Gravity", "Zero Gravira", "Zero Graviga"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Gravity", "Sleight Gravira", "Sleight Graviga"]
@@ -524,7 +527,8 @@
                 "Super Metroid": ["Grapple Beam"],
                 "Super Metroid Map Rando": ["Grapple"],
                 "The Minish Cap": ["Gust Jar"],
-                "ULTRAKILL": ["Whiplash"]
+                "ULTRAKILL": ["Whiplash"],
+                "Pokemon Black and White": ["Red Chain"]
             }
         },
         {
@@ -551,6 +555,7 @@
                 "Pokemon Crystal": ["HM07 Waterfall", "HM03 Surf", "$Shuffle"],
                 "Pokemon Emerald": ["HM07 Waterfall", "HM03 Surf", "$Shuffle"],
                 "Pokemon Red and Blue": ["HM03 Surf"],
+                "Pokemon Black and White": ["HM03 Surf", "HM05 Waterfall", "$Shuffle"],
                 "Donkey Kong Country 2": ["Swim", "Enguarde", "$Shuffle"],
                 "Donkey Kong Toluca": ["Swim", "Enguarde", "$Shuffle"],
                 "Soul Blazer": ["Big House Main Mermaid with Gift", "Bubble Armor", "the Big Pearl"],
@@ -658,7 +663,8 @@
                 "Paper Mario: The Thousand-Year Door": ["Earth Quake"],
                 "The Minish Cap": ["Mole Mitts", "Dig Butterfly"],
                 "Pokemon Crystal": ["TM08 Rock Smash"],
-                "Pokemon Emerald": ["HM06 Rock Smash"]
+                "Pokemon Emerald": ["HM06 Rock Smash"],
+                "Pokemon Black and White": ["TM94 Rock Smash"]
             }
         },
         {
@@ -729,7 +735,8 @@
                 "The Minish Cap": ["Lantern"],
                 "Pokemon Crystal": ["HM05 Flash"],
                 "Pokemon Emerald": ["HM05 Flash"],
-                "Pokemon Red and Blue": ["HM05 Flash"]
+                "Pokemon Red and Blue": ["HM05 Flash"],
+                "Pokemon Black and White": ["TM70 Flash"]
             }
         },
         {
@@ -792,6 +799,7 @@
                 "Super Metroid Map Rando": ["XRayScope"],
                 "Pokemon Emerald": ["Devon Scope"],
                 "Pokemon Red and Blue": ["Silph Scope"],
+                "Pokemon Black and White": ["Parcel", "Dragon Skull", "Dowsing Machine", "Machine Part", "Explorer Kit", "$Shuffle"],
                 "Donkey Kong Toluca": ["Parry"],
                 "Soul Blazer": ["A.Leaf", "Mole's Ribbon", "Soul Armor", "$Shuffle"],
                 "Kingdom Hearts": ["Sliding Dash", "Blitz", "$Shuffle"],
@@ -894,7 +902,8 @@
                 "The Minish Cap": ["Roc's Cape"],
                 "Kingdom Hearts": ["Progressive Glide"],
                 "Kingdom Hearts 2": ["Glide"],
-                "Kingdom Hearts Birth by Sleep": ["Glide", "Fire Glide", "Superglide"]
+                "Kingdom Hearts Birth by Sleep": ["Glide", "Fire Glide", "Superglide"],
+                "Pokemon Black and White": ["Silver Wing"]
             }
         },
         {
@@ -928,6 +937,7 @@
                 "Pokemon Crystal": ["Coin Case", "Card Key", "$Shuffle"],
                 "Pokemon Emerald": ["Coin Case", "$Shuffle"],
                 "Pokemon Red and Blue": ["Coin Case", "Card Key", "$Shuffle"],
+                "Pokemon Black and White": ["Blue Card"],
                 "Soul Blazer": ["a pass"],
                 "The Minish Cap": ["Carlov Medal"]
             }
@@ -947,7 +957,8 @@
                 "Skyward Sword": ["Small Seed Satchel", "Life Tree Seedling", "Progressive Pouch"],
                 "The Wind Waker": ["Delivery Bag", "Bait Bag", "Spoils Bag", "$Shuffle"],
                 "Paper Mario: The Thousand-Year Door": ["Strange Sack"],
-                "Soul Blazer": ["Delicious Seeds"]
+                "Soul Blazer": ["Delicious Seeds"],
+                "Pokemon Black and White": ["Loot Sack"]
             }
         },
         {
@@ -994,6 +1005,7 @@
                 "Pokemon Crystal": ["S.S. Ticket"],
                 "Pokemon Emerald": ["S.S. Ticket"],
                 "Pokemon Red and Blue": ["S.S. Ticket"],
+                "Pokemon Black and White": ["Oak's Letter", "Wingull Gram 1", "Wingull Gram 2", "Wingull Gram 3", "$Shuffle"],
                 "Kingdom Hearts": ["Torn Page"],
                 "Kingdom Hearts 2": ["Torn Page"],
                 "Kingdom Hearts RE Chain of Memories": ["Key to Rewards Traverse Town", "Key to Rewards Castle Oblivion",
@@ -1135,6 +1147,7 @@
                 "Pokemon Crystal": ["Bicycle"],
                 "Pokemon Emerald": ["Mach Bike"],
                 "Pokemon Red and Blue": ["Bicycle"],
+                "Pokemon Black and White": ["Bicycle"],
                 "Donkey Kong Country 2": ["Skull Kart"],
                 "Donkey Kong Toluca": ["Progressive Vehicle"],
                 "Kirby Nightmare in Dream Land": ["UFO"],
@@ -1169,7 +1182,8 @@
                 "Paper Mario: The Thousand-Year Door": ["Vivian"],
                 "Donkey Kong Toluca": ["Waterfall Barrel"],
                 "Pokemon Emerald": ["HM08 Dive"],
-                "Pokemon Crystal": ["HM_WHIRLPOOL"]
+                "Pokemon Crystal": ["HM_WHIRLPOOL"],
+                "Pokemon Black and White": ["HM06 Dive"]
             }
         },
         {
@@ -1269,7 +1283,8 @@
                 "Kingdom Hearts 2": ["Disney Castle Key", "Ice Cream", "Membership Card", "Bone Fist", "Scimitar", "Battlefields of War", "$Shuffle"],
                 "Kingdom Hearts Birth by Sleep": ["Disney Town", "Mickey D-Link", "The Mysterious Tower", "Donald D-Link", "Goofy D-Link", "Radiant Garden", "Maleficent D-Link", "Never Land", "Mirage Arena", "Olympus Coliseum", "Zack D-Link", "$Shuffle"],
                 "Kingdom Hearts RE Chain of Memories": ["World Card Twilight Town", "Key to Rewards Twilight Town", "World Card Twilight Town", "Key to Rewards Twilight Town", "World Card Hollow Bastion", "Key to Rewards Hollow Bastion", "World Card Neverland", "Key to Rewards Neverland", "World Card Atlantica", "Key to Rewards Atlantica", "World Card Halloween Town", "Key to Rewards Halloween Town", "World Card Monstro", "Key to Rewards Monstro", "World Card Agrabah", "Key to Rewards Agrabah", "World Card Olympus Coliseum", "Key to Rewards Olympus Coliseum", "World Card Wonderland", "Key to Rewards Wonderland", "World Card Destiny Islands", "Key to Rewards Destiny Islands", "$Shuffle"],
-                "Kingdom Hearts": ["Hollow Bastion", "Neverland", "Atlantica", "Halloween Town", "Monstro", "Agrabah", "Olympus Coliseum", "Wonderland", "Destiny Islands", "$Shuffle"]
+                "Kingdom Hearts": ["Hollow Bastion", "Neverland", "Atlantica", "Halloween Town", "Monstro", "Agrabah", "Olympus Coliseum", "Wonderland", "Destiny Islands", "$Shuffle"],
+                "Pokemon Black and White": ["Basement Key", "Lock Capsule", "$Shuffle"]
             }
         },
         {
@@ -1311,7 +1326,8 @@
                 "TUNIC": ["Torch", "Dath Stone"],
                 "CrossCode": ["Wave"],
                 "Donkey Kong Country 2": ["Warp Barrels"],
-                "Donkey Kong Toluca": ["Warp Barrel"]
+                "Donkey Kong Toluca": ["Warp Barrel"],
+                "Pokemon Black and White": ["Liberty Pass", "Maglev Pass", "S.S. Ticket", "$Shuffle"]
             }
         },
         {
@@ -1348,7 +1364,8 @@
                 "Kingdom Hearts 2": ["Stitch", "Peter Pan", "Genie", "$Shuffle"],
                 "Kingdom Hearts Birth by Sleep": ["Experiment 626 D-Link", "Peter Pan D-Link", "$Shuffle"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Tinker Bell", "Card Set Dumbo", "Card Set Bambi", "Card Set Genie", "Card Set Simba", "$Shuffle"],
-                "Kingdom Hearts": ["Tinker Bell", "Dumbo", "Bambi", "Genie", "Simba", "$Shuffle"]
+                "Kingdom Hearts": ["Tinker Bell", "Dumbo", "Bambi", "Genie", "Simba", "$Shuffle"],
+                "Pokemon Black and White": ["Light Stone", "Dark Stone", "$Shuffle"]
             }
         }
     ]
