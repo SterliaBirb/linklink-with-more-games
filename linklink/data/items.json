@@ -37,6 +37,7 @@
                 "The Wind Waker": ["Progressive Sword"],
                 "A Hat in Time": ["Umbrella"],
                 "Hollow Knight": ["Pale_Ore"],
+                "Hollow Knight: Silksong": ["Needle Upgrades", "Pale Oils"],
                 "Minecraft": ["Progressive Weapons"],
                 "Ori and the Will of the Wisps": ["Sword", "Rapid Sword", "$Buffer_1"],
                 "Outer Wilds": ["Translators", "$Shuffle"],
@@ -53,6 +54,7 @@
                 "Kingdom Hearts": ["Sonic Blade", "Ars Arcanum", "Ragnarok", "Zantetsuken", "$Shuffle"],
                 "Kingdom Hearts Birth by Sleep": ["Sonic Blade", "Ars Arcanum", "Strike Raid", "Ragnarok", "Zantetsuken", "$Shuffle"],
                 "Kingdom Hearts RE Chain of Memories": ["Sleight Sonic Blade", "Sleight Ars Arcanum", "Sleight Strike Raid", "Sleight Ragnarok", "Sleight Zantetsuken", "$Shuffle"],
+                "Nine Sols": ["Shadow Strike", "Enhanced Blade"],
                 "ULTRAKILL": ["Revolver - Piercer", "Revolver - Marksman", "Revolver - Sharpshooter", "Revolver - Standard", "Revolver - Alternate"]
             }
         },
@@ -73,6 +75,7 @@
                 "The Legend of Zelda - Spirit Tracks": ["Sword (Progressive)", "Sword Beam Swordsman's Scroll",
                     "Great Spin Swordsman's Scroll"],
                 "The Wind Waker": ["Progressive Sword", "Hurricane Spin"],
+                "Hollow Knight: Silksong": ["Needle Strike"],
                 "Minecraft": ["Sharpness III Book"],
                 "Ori and the Will of the Wisps": ["Melting Sword"],
                 "Outer Wilds": ["Translators", "$Shuffle"],
@@ -92,6 +95,7 @@
                 "Kingdom Hearts": ["Scan"],
                 "Kingdom Hearts 2": ["Scan", "Aerial Recovery", "$Shuffle"],
                 "Kingdom Hearts Birth by Sleep": ["Aerial Recovery"],
+                "Nine Sols": ["Enhanced Talisman"],
                 "ULTRAKILL": ["Shotgun - Alternate", "Shotgun - Standard", "Nailgun - Alternate", "Nailgun - Standard"]
             }
         },
@@ -115,6 +119,7 @@
                 "Twilight Princess": ["Shields"],
                 "The Wind Waker": ["Progressive Shield"],
                 "Hollow Knight": ["Baldur_Shell"],
+                "Hollow Knight: Silksong": ["Warding Bell"],
                 "Minecraft": ["Shield"],
                 "Outer Wilds": ["Silent Running Mode"],
                 "TUNIC": ["Shield"],
@@ -128,6 +133,7 @@
                 "Kingdom Hearts 2": ["Reflect Element"],
                 "Kingdom Hearts Birth by Sleep": ["Aero", "Aerora", "Aeroga"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Aero", "Sleight Aerora", "Sleight Aeroga"],
+                "Nine Sols": ["Unbounded Counter"],
                 "ULTRAKILL": ["Feedbacker", "Knuckleblaster"]
             }
         },
@@ -147,6 +153,7 @@
                 "The Wind Waker": ["Progressive Bow"],
                 "ANIMAL WELL": ["matchbox", "Match"],
                 "Hollow Knight": ["Fireball"],
+                "Hollow Knight: Silksong": ["Flintslate", "Wispfire Lantern", "$Shuffle"],
                 "Minecraft": ["Flint and Steel", "Campfire", "$Shuffle"],
                 "Ori and the Blind Forest": ["ChargeFlame"],
                 "Ori and the Will of the Wisps": ["Blaze", "Melting Blaze"],
@@ -173,6 +180,7 @@
                 "Kingdom Hearts 2": ["Fire Element"],
                 "Kingdom Hearts Birth by Sleep": ["Fire", "Fira", "Firaga"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Fire", "Sleight Fira", "Sleight Firaga"],
+                "Nine Sols": ["Qi Blade Jade"],
                 "ULTRAKILL": ["Shotgun - Core Eject", "Shotgun - Pump Charge", "Shotgun - Sawed-On"]
             }
         },
@@ -188,6 +196,7 @@
                 "Ship of Harkinian": ["Ice Arrow"],
                 "A Hat in Time": ["Ice Hat", "Yarn"],
                 "Hollow Knight": ["Scream"],
+                "Hollow Knight: Silksong": ["Memory Crystal"],
                 "Minecraft": ["Resource Blocks"],
                 "TUNIC": ["Magic Dagger"],
                 "Paper Mario: The Thousand-Year Door": ["Ice Storm"],
@@ -206,7 +215,8 @@
                 "Kingdom Hearts": ["Progressive Blizzard"],
                 "Kingdom Hearts 2": ["Blizzard Element"],
                 "Kingdom Hearts Birth by Sleep": ["Blizzard", "Blizzara", "Blizzaga"],
-                "Kingdom Hearts RE Chain of Memories": ["Card Set Blizzard", "Sleight Blizzara", "Sleight Blizzaga"]
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Blizzard", "Sleight Blizzara", "Sleight Blizzaga"],
+                "Nine Sols": ["Stasis Jade"]
             }
         },
         {
@@ -223,6 +233,7 @@
                 "The Legend of Zelda - Spirit Tracks": ["Compass of Light"],
                 "Twilight Princess": ["Hawkeye"],
                 "The Wind Waker": ["Progressive Bow"],
+                "Hollow Knight: Silksong": ["Throwing Ring"],
                 "Minecraft": ["Infinity Book", "32 Arrows", "Single Arrow"],
                 "Ori and the Will of the Wisps": ["Melting Bow"],
                 "Paper Mario: The Thousand-Year Door": ["Shooting Star"],
@@ -233,7 +244,8 @@
                 "Super Metroid": ["Wave Beam"],
                 "Super Metroid Map Rando": ["Wave"],
                 "Soul Blazer": ["Light Arrow"],
-                "The Minish Cap": ["Bow Butterfly"]
+                "The Minish Cap": ["Bow Butterfly"],
+                "Nine Sols": ["Rhizomatic Bomb"]
             }
         },
         {
@@ -255,6 +267,7 @@
                 "The Legend of Zelda - Spirit Tracks": ["Bow (Progressive)"],
                 "Twilight Princess": ["Progressive Hero's Bow"],
                 "The Wind Waker": ["Progressive Bow", "Quiver Capacity Upgrade"],
+                "Hollow Knight: Silksong": ["Silkshot (Original)", "Silkshot (Forge Daughter)", "Silkshot (Twelfth Architect)", "$Shuffle"],
                 "Minecraft": ["Archery"],
                 "Ori and the Will of the Wisps": ["Bow", "Bow Efficiency"],
                 "TUNIC": ["Gun"],
@@ -263,11 +276,12 @@
                 "Donkey Kong Toluca": ["Squitter", "Ellie", "Squawks", "$Shuffle"],
                 "Kirby Nightmare in Dream Land": ["Laser"],
                 "The Minish Cap": ["Progressive Bow"],
+                "Nine Sols": ["Progressive Cloud Piercer"],
                 "ULTRAKILL": ["Nailgun - Attractor", "Nailgun - Overheat","Nailgun - JumpStart"]
             }
         },
         {
-            "count": 2,
+            "count": 3,
             "name": "Boomerang",
             "linklink": {
                 "The Legend of Zelda": ["Boomerang", "Magical Boomerang"],
@@ -284,13 +298,15 @@
                 "The Legend of Zelda - Spirit Tracks": ["Boomerang"],
                 "Twilight Princess": ["Gale Boomerang"],
                 "The Wind Waker": ["Boomerang"],
+                "Hollow Knight: Silksong": ["Progressive Curveclaw"],
                 "ANIMAL WELL": ["Mock Disc", "Disc"],
                 "Ori and the Will of the Wisps": ["Shuriken", "Shuriken Efficiency"],
                 "Paper Mario: The Thousand-Year Door": ["Koops", "Thunder Rage"],
                 "Donkey Kong Toluca": ["Tracker Barrel"],
                 "Kirby Nightmare in Dream Land": ["Cutter"],
                 "Kirby Super Star": ["Cutter"],
-                "The Minish Cap": ["Progressive Boomerang"]
+                "The Minish Cap": ["Progressive Boomerang"],
+                "Nine Sols": ["Progressive Shadow Hunter"]
             }
         },
         {
@@ -313,6 +329,7 @@
                 "The Legend of Zelda - Spirit Tracks": ["Bombs (Progressive)"],
                 "Twilight Princess": ["Bomb Bag", "Giant Bomb Bag"],
                 "The Wind Waker": ["Bombs", "Bomb Bag Capacity Upgrade"],
+                "Hollow Knight: Silksong": ["Pimpillo", "Voltvessels", "$Shuffle"],
                 "ANIMAL WELL": ["F. Pack", "Firecrackers", "Firecracker Refill", "$Shuffle"],
                 "A Hat in Time": ["Brewing Hat", "Yarn"],
                 "Ori and the Blind Forest": ["Grenade", "Grenade Efficiency"],
@@ -332,6 +349,7 @@
                 "Kirby Super Star": ["Bomb", "Crash", "$Shuffle"],
                 "Soul Blazer": ["Spark Bomb", "Magic Flare", "Red-Hot Ball", "$Shuffle"],
                 "The Minish Cap": ["Bomb Bag", "Remote Bomb", "$Shuffle"],
+                "Nine Sols": ["Progressive Thunder Buster"],
                 "ULTRAKILL": ["Railcannon - Electric", "Railcannon - Screwdriver", "Railcannon - Malicious", "Rocket Launcher - Freezeframe", "Rocket Launcher - S.R.S. Cannon", "Rocket Launcher - Firestarter"]
             }
         },
@@ -353,6 +371,7 @@
                 "Skyward Sword": ["Goddess's Harp"],
                 "Twilight Princess": ["Spirit Flute"],
                 "The Wind Waker": ["Wind Waker"],
+                "Hollow Knight: Silksong": ["Needolin"],
                 "ANIMAL WELL": ["Animal Flute"],
                 "Paper Mario: The Thousand-Year Door": ["Sleepy Sheep"],
                 "Pokemon Crystal": ["Poke Flute", "HM02 Fly"],
@@ -362,7 +381,8 @@
                 "Kirby Nightmare in Dream Land": ["Mike"],
                 "Kirby Super Star": ["Mike"],
                 "Soul Blazer": ["Harp String"],
-                "The Minish Cap": ["Ocarina"]
+                "The Minish Cap": ["Ocarina"],
+                "Nine Sols": ["(Artifact) Ancient Sheet Music"]
             }
         },
         {
@@ -376,6 +396,7 @@
                 "SMZ3": ["Cape"],
                 "Ship of Harkinian": ["Double Defense"],
                 "The Wind Waker": ["Magic Armor"],
+                "Hollow Knight: Silksong": ["Magnetite Dice"],
                 "A Hat in Time": ["Hover Badge", "Yarn"],
                 "Minecraft": ["Progressive Armor"],
                 "Ori and the Blind Forest": ["Bash"],
@@ -390,7 +411,8 @@
                 "Soul Blazer": ["Light Armor"],
                 "Kingdom Hearts": ["Leaf Bracer", "Second Chance", "Guard+Barrier", "$Shuffle"],
                 "Kingdom Hearts 2": ["Leaf Bracer", "Second Chance", "Guard", "$Shuffle"],
-                "Kingdom Hearts Birth by Sleep": ["Leaf Bracer", "Second Chance", "Renewal Barrier", "$Shuffle"]
+                "Kingdom Hearts Birth by Sleep": ["Leaf Bracer", "Second Chance", "Renewal Barrier", "$Shuffle"],
+                "Nine Sols": ["Iron Skin Jade"]
             }
         },
         {
@@ -405,6 +427,7 @@
                 "SMZ3": ["ProgressiveTunic"],
                 "Ship of Harkinian": ["Zora Tunic"],
                 "The Legend of Zelda - Spirit Tracks": ["Recruit Uniform"],
+                "Hollow Knight: Silksong": ["Fractured Mask"],
                 "Minecraft": ["Progressive Armor"],
                 "Ori and the Will of the Wisps": ["Resilience"],
                 "Outer Wilds": ["Spacesuit", "Landing Camera"],
@@ -422,7 +445,8 @@
                 "Soul Blazer": ["Mystic Armor"],
                 "Kingdom Hearts": ["Leaf Bracer", "Second Chance", "Guard+Barrier", "$Shuffle"],
                 "Kingdom Hearts 2": ["Leaf Bracer", "Second Chance", "Guard", "$Shuffle"],
-                "Kingdom Hearts Birth by Sleep": ["Leaf Bracer", "Second Chance", "Renewal Barrier", "$Shuffle"]
+                "Kingdom Hearts Birth by Sleep": ["Leaf Bracer", "Second Chance", "Renewal Barrier", "$Shuffle"],
+                "Nine Sols": ["Revival Jade"]
             }
         },
         {
@@ -451,7 +475,8 @@
                 "Soul Blazer": ["Elemental Mail"],
                 "Kingdom Hearts": ["Leaf Bracer", "Second Chance", "Guard+Barrier", "$Shuffle"],
                 "Kingdom Hearts 2": ["Leaf Bracer", "Second Chance", "Guard", "$Shuffle"],
-                "Kingdom Hearts Birth by Sleep": ["Leaf Bracer", "Second Chance", "Renewal Barrier", "$Shuffle"]
+                "Kingdom Hearts Birth by Sleep": ["Leaf Bracer", "Second Chance", "Renewal Barrier", "$Shuffle"],
+                "Nine Sols": ["Divine Hand Jade"]
             }
         },
         {
@@ -516,6 +541,7 @@
                 "The Legend of Zelda - Spirit Tracks": ["Whip"],
                 "Twilight Princess": ["Progressive Clawshot"],
                 "The Wind Waker": ["Grappling Hook", "Hookshot"],
+                "Hollow Knight: Silksong": ["Clawline", "Clawline (Left)", "Clawline (Right)", "$Shuffle"],
                 "A Hat in Time": ["Hookshot Badge"],
                 "Minecraft": ["Lead"],
                 "Ori and the Will of the Wisps": ["Grapple", "Ultra Grapple"],
@@ -528,7 +554,8 @@
                 "Super Metroid Map Rando": ["Grapple"],
                 "The Minish Cap": ["Gust Jar"],
                 "ULTRAKILL": ["Whiplash"],
-                "Pokemon Black and White": ["Red Chain"]
+                "Pokemon Black and White": ["Red Chain"],
+                "Nine Sols": ["Grapple"]
             }
         },
         {
@@ -549,6 +576,7 @@
                 "Skyward Sword": ["Water Dragon's Scale"],
                 "Twilight Princess": ["Zora Armor"],
                 "Hollow Knight": ["Swim", "Isma's_Tear"],
+                "Hollow Knight: Silksong": ["Swim"],
                 "Ori and the Blind Forest": ["CleanWater"],
                 "Ori and the Will of the Wisps": ["Clean Water", "Water Dash", "Water Breath"],
                 "Paper Mario: The Thousand-Year Door": ["Boat", "Black Key (Boat)"],
@@ -579,7 +607,8 @@
                 "Ori and the Will of the Wisps": ["Hammer", "Melting Hammer"],
                 "Paper Mario: The Thousand-Year Door": ["Progressive Hammer"],
                 "Kirby Nightmare in Dream Land": ["Hammer"],
-                "Kirby Super Star": ["Hammer"]
+                "Kirby Super Star": ["Hammer"],
+                "Nine Sols": ["Charged Strike"]
             }
         },
         {
@@ -641,7 +670,8 @@
                 "Kingdom Hearts": ["Progressive Thunder"],
                 "Kingdom Hearts 2": ["Thunder Element"],
                 "Kingdom Hearts Birth by Sleep": ["Thunder", "Thundara", "Thundaga"],
-                "Kingdom Hearts RE Chain of Memories": ["Card Set Thunder", "Sleight Thundara", "Sleight Thundaga"]
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Thunder", "Sleight Thundara", "Sleight Thundaga"],
+                "Nine Sols": ["Mystic Nymph: Scout Mode"]
             }
         },
         {
@@ -680,6 +710,7 @@
                 "Ship of Harkinian": ["Hover Boots"],
                 "A Hat in Time": ["Sprint Hat", "No Bonk Badge", "Yarn"],
                 "Hollow Knight": ["Cloak", "$Shuffle"],
+                "Hollow Knight: Silksong": ["Progressive Swift Step", "Swift Step (Left)", "Swift Step (Right)", "$Shuffle"],
                 "Ori and the Blind Forest": ["Dash"],
                 "Ori and the Will of the Wisps": ["Dash", "Extra Air Dash"],
                 "TUNIC": ["Anklet", "Hero's Laurels"],
@@ -693,7 +724,8 @@
                 "Kirby Super Star": ["Wheel"],
                 "The Minish Cap": ["Pegasus Boots"],
                 "Kingdom Hearts 2": ["Quick Run"],
-                "Kingdom Hearts Birth by Sleep": ["Air Slide", "Ice Slide", "$Shuffle"]
+                "Kingdom Hearts Birth by Sleep": ["Air Slide", "Ice Slide", "$Shuffle"],
+                "Nine Sols": ["Air Dash"]
             }
         },
         {
@@ -708,6 +740,7 @@
                 "Ship of Harkinian": ["Magic Meter"],
                 "The Wind Waker": ["Progressive Magic Meter"],
                 "Hollow Knight": ["VesselFragments", "$Shuffle"],
+                "Hollow Knight: Silksong": ["SilkHearts"],
                 "TUNIC": ["MP Offering"],
                 "Paper Mario: The Thousand-Year Door": ["FP Plus"],
                 "Soul Blazer": ["Magic Armor", "Magic Bell", "$Shuffle"]
@@ -724,6 +757,7 @@
                 "Twilight Princess": ["Lantern"],
                 "ANIMAL WELL": ["UV Lantern", "Lantern"],
                 "Hollow Knight": ["Lumafly_Lantern"],
+                "Hollow Knight: Silksong": ["Weavelight"],
                 "Ori and the Will of the Wisps": ["Flash", "Flash Efficiency"],
                 "Outer Wilds": ["Stranger Light Modulator"],
                 "TUNIC": ["Lantern"],
@@ -787,6 +821,7 @@
                 "Twilight Princess": ["Progressive Fused Shadow", "Progressive Mirror Shard", "$Shuffle"],
                 "The Wind Waker": ["Din's Pearl", "Farore's Pearl", "Nayru's Pearl", "$Shuffle"],
                 "Hollow Knight": ["Lurien", "Monomon", "Herrah", "$Shuffle"],
+                "Hollow Knight: Silksong": ["Melodies", "Snare Setter", "Maiden Soul", "Seeker Soul", "Hermit Soul", "Diving Bell Key", "Hunter's Heart", "Encrusted Heart", "Pollen Heart", "Conjoined Heart", "Everbloom", "$Shuffle"],
                 "Minecraft": ["Dragon Egg Shard", "8 Netherite Scrap", "3 Ender Pearls"],
                 "Ori and the Blind Forest": ["GinsoKey", "ForlornKey", "HoruKey", "$Shuffle"],
                 "Outer Wilds": ["Warp Core Installation Manual", "Coordinates"],
@@ -805,7 +840,8 @@
                 "Kingdom Hearts": ["Sliding Dash", "Blitz", "$Shuffle"],
                 "Kingdom Hearts 2": ["Slide Dash"],
                 "Kingdom Hearts Birth by Sleep": ["Sliding Dash", "Blitz", "$Shuffle"],
-                "Kingdom Hearts RE Chain of Memories": ["Sleight Sliding Dash", "Sleight Blitz", "$Shuffle"]
+                "Kingdom Hearts RE Chain of Memories": ["Sleight Sliding Dash", "Sleight Blitz", "$Shuffle"],
+                "Nine Sols": ["Sol Seals", "$Shuffle"]
             }
         },
         {
@@ -834,6 +870,7 @@
                     "Song of Passing", "$Shuffle"],
                 "A Hat in Time": ["Dweller Mask", "Time Stop Hat", "$Shuffle"],
                 "Hollow Knight": ["Great_Slash", "Dash_Slash", "Cyclone_Slash", "$Shuffle"],
+                "Hollow Knight: Silksong": ["Spells", "$Shuffle"],
                 "Minecraft": ["Infinity Book", "Silk Touch Book", "Channeling Book", "Piercing IV Book",
                     "Looting III Book", "$Shuffle"],
                 "Ori and the Will of the Wisps": ["Spear", "Sentry", "$Buffer_1", "$Shuffle"],
@@ -845,7 +882,8 @@
                 "Soul Blazer": ["Tornado", "Rotator", "Thunder Ring", "Mermaid's Tears", "$Shuffle"],
                 "Kingdom Hearts": ["Progressive Stop"],
                 "Kingdom Hearts Birth by Sleep": ["Stop", "Stopra", "Stopga"],
-                "Kingdom Hearts RE Chain of Memories": ["Card Set Stop", "Sleight Stopra", "Sleight Stopga"]
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Stop", "Sleight Stopra", "Sleight Stopga"],
+                "Nine Sols": ["Enhanced Qi Blast", "Progressive Full Control", "Progressive Water Flow", "$Shuffle"]
             }
         },
         {
@@ -870,6 +908,7 @@
                 "The Legend of Zelda - Oracle of Ages": ["Feather"],
                 "The Legend of Zelda - Oracle of Seasons": ["Progressive Feather"],
                 "Hollow Knight": ["Monarch_Wings"],
+                "Hollow Knight: Silksong": ["Faydown Cloak"],
                 "Ori and the Blind Forest": ["DoubleJump"],
                 "Ori and the Will of the Wisps": ["Double Jump", "Triple Jump", "Extra Double Jump"],
                 "Paper Mario: The Thousand-Year Door": ["Progressive Boots"],
@@ -884,7 +923,8 @@
                 "Kirby Nightmare in Dream Land": ["Hi-Jump"],
                 "Kingdom Hearts": ["High Jump"],
                 "Kingdom Hearts 2": ["High Jump"],
-                "Kingdom Hearts Birth by Sleep": ["High Jump", "Doubleflight"]
+                "Kingdom Hearts Birth by Sleep": ["High Jump", "Doubleflight"],
+                "Nine Sols": ["Cloud Leap"]
             }
         },
         {
@@ -893,6 +933,7 @@
             "linklink": {
                 "The Legend of Zelda - Oracle of Seasons": ["Progressive Feather"],
                 "The Wind Waker": ["Deku Leaf"],
+                "Hollow Knight: Silksong": ["Drifter's Cloak"],
                 "Ori and the Blind Forest": ["Glide"],
                 "Ori and the Will of the Wisps": ["Glide"],
                 "Paper Mario: The Thousand-Year Door": ["Plane Mode", "Black Key (Plane)"],
@@ -916,6 +957,7 @@
                 "Ship of Harkinian": ["Slingshot"],
                 "Skyward Sword": ["Progressive Slingshot"],
                 "Twilight Princess": ["Slingshot"],
+                "Hollow Knight: Silksong": ["Quick Sling"],
                 "ANIMAL WELL": ["B. Ball"],
                 "Paper Mario: The Thousand-Year Door": ["Coconut Bomb"],
                 "Metroid Fusion": ["Wide Beam"],
@@ -933,6 +975,7 @@
                 "The Legend of Zelda - Phantom Hourglass": ["Member's Card (Progressive)"],
                 "Ship of Harkinian": ["Gerudo Membership Card"],
                 "The Wind Waker": ["Fill-Up Coupon"],
+                "Hollow Knight: Silksong": ["Craw Summons"],
                 "Paper Mario: The Thousand-Year Door": ["Train Ticket", "Blimp Ticket", "$Shuffle"],
                 "Pokemon Crystal": ["Coin Case", "Card Key", "$Shuffle"],
                 "Pokemon Emerald": ["Coin Case", "$Shuffle"],
@@ -956,6 +999,7 @@
                 "Ship of Harkinian": ["Deku Nut Bag", "Beans", "$Shuffle"],
                 "Skyward Sword": ["Small Seed Satchel", "Life Tree Seedling", "Progressive Pouch"],
                 "The Wind Waker": ["Delivery Bag", "Bait Bag", "Spoils Bag", "$Shuffle"],
+                "Hollow Knight: Silksong": ["Progressive Tool Pouch"],
                 "Paper Mario: The Thousand-Year Door": ["Strange Sack"],
                 "Soul Blazer": ["Delicious Seeds"],
                 "Pokemon Black and White": ["Loot Sack"]
@@ -974,6 +1018,7 @@
                 "Ship of Harkinian": ["Lens of Truth"],
                 "The Wind Waker": ["Telescope", "Hero's Charm"],
                 "Hollow Knight": ["World_Sense"],
+                "Hollow Knight: Silksong": ["Farsight"],
                 "Minecraft": ["Spyglass"],
                 "Outer Wilds": ["Scout", "Imaging Rule", "$Shuffle"],
                 "Paper Mario: The Thousand-Year Door": ["The Letter \"p\"", "Ms. Mawz", "$Shuffle"],
@@ -996,6 +1041,7 @@
                 "Twilight Princess": ["Auru's Memo", "Ashei's Sketch"],
                 "The Wind Waker": ["Mail", "$Shuffle"],
                 "Hollow Knight": ["Collector's_Map"],
+                "Hollow Knight: Silksong": ["Maps", "$Shuffle"],
                 "Minecraft": ["Infinity Book", "Silk Touch Book", "Channeling Book", "Piercing IV Book",
                     "Looting III Book", "$Shuffle"],
                 "TUNIC": ["Pages", "$Shuffle"],
@@ -1026,10 +1072,12 @@
                 "The Legend of Zelda - Spirit Tracks": ["Stamp Book"],
                 "Twilight Princess": ["Progressive Sky Book"],
                 "Hollow Knight": ["Hunter's_Journal"],
+                "Hollow Knight: Silksong": ["Hunter's Journal"],
                 "Minecraft": ["Enchanting"],
                 "TUNIC": ["Pages", "$Shuffle"],
                 "Paper Mario: The Thousand-Year Door": ["Goldbob Guide", "Ragged Diary", "$Shuffle"],
-                "The Minish Cap": ["Books"]
+                "The Minish Cap": ["Books"],
+                "Nine Sols": ["(Artifact) Legend of the Porky Heroes"]
             }
         },
         {
@@ -1047,6 +1095,7 @@
                 "Twilight Princess": ["Wallet"],
                 "The Wind Waker": ["Wallet Capacity Upgrade"],
                 "Hollow Knight": ["BossGeo", "GeoChests", "$Shuffle"],
+                "Hollow Knight: Silksong": ["Relics", "Currency", "$Shuffle"],
                 "Minecraft": ["8 Emeralds", "4 Emeralds", "8 Gold Ore", "4 Diamond Ore", "$Shuffle"],
                 "Ori and the Blind Forest": ["EX200", "EX100"],
                 "Ori and the Will of the Wisps": ["200 Spirit Light"],
@@ -1056,7 +1105,8 @@
                 "Donkey Kong Country 2": ["Banana Extractinator"],
                 "Donkey Kong Toluca": ["Banana Extractinator"],
                 "Soul Blazer": ["Lucky Blade"],
-                "The Minish Cap": ["Big Wallet"]
+                "The Minish Cap": ["Big Wallet"],
+                "Nine Sols": ["Recyclables", "$Shuffle"]
             }
         },
         {
@@ -1080,6 +1130,7 @@
                 "The Wind Waker": ["Heart Container", "Piece of Heart"],
                 "ANIMAL WELL": ["Big Blue Fruit"],
                 "Hollow Knight": ["MaskShards", "$Shuffle"],
+                "Hollow Knight: Silksong": ["MaskShard"],
                 "Ori and the Blind Forest": ["HealthCell"],
                 "Ori and the Will of the Wisps": ["Health Fragment"],
                 "Outer Wilds": ["Oxygen Capacity Upgrade"],
@@ -1088,7 +1139,8 @@
                 "Donkey Kong Country 2": ["Backup DK Barrel"],
                 "Donkey Kong Toluca": ["Backup DK Barrel"],
                 "Kirby Nightmare in Dream Land": ["Vitality"],
-                "The Minish Cap": ["Heart Container"]
+                "The Minish Cap": ["Heart Container"],
+                "Nine Sols": ["Poisons", "Pipe Upgrade", "Pipe Vial", "$Shuffle"]
             }
         },
         {
@@ -1098,6 +1150,7 @@
                 "The Legend of Zelda - Phantom Hourglass": ["Sand of Hours (Boss)", "Sand of Hours (Small)",
                     "Sand of Hours"],
                 "Hollow Knight": ["VesselFragments", "$Shuffle"],
+                "Hollow Knight: Silksong": ["SpoolFragment"],
                 "Minecraft": ["500 XP", "100 XP", "50 XP"],
                 "Ori and the Blind Forest": ["EnergyCell"],
                 "Ori and the Will of the Wisps": ["Energy Fragment"],
@@ -1105,7 +1158,8 @@
                 "TUNIC": ["MP Offering", "MP Berry x2", "MP Berry x3"],
                 "Paper Mario: The Thousand-Year Door": ["Whacka Bump", "Life Shroom", "Ultra Shroom", "Jammin' Jelly", "Jelly Ultra", "Chuckola Cola", "$Shuffle"],
                 "CrossCode": ["SP Upgrade"],
-                "Donkey Kong Country 2": ["1-Up Balloon"]
+                "Donkey Kong Country 2": ["1-Up Balloon"],
+                "Nine Sols": ["Qi Boost"]
             }
         },
         {
@@ -1113,11 +1167,13 @@
             "name": "Climb",
             "linklink": {
                 "Hollow Knight": ["Claw", "$Shuffle"],
+                "Hollow Knight: Silksong": ["Cling Grip", "Cling Grip (Left)", "Cling Grip (Right)", "$Shuffle"],
                 "Ori and the Blind Forest": ["WallJump", "Climb"],
                 "Ori and the Will of the Wisps": ["Sticky"],
                 "Donkey Kong Country 2": ["Cling", "Climb", "$Shuffle"],
                 "Donkey Kong Toluca": ["Climb"],
-                "The Minish Cap": ["Grip Ring"]
+                "The Minish Cap": ["Grip Ring"],
+                "Nine Sols": ["Wall Climb"]
             }
         },
         {
@@ -1164,11 +1220,13 @@
                 "Skyward Sword": ["Progressive Pouch", "Extra Wallet", "$Shuffle"],
                 "A Hat in Time": ["Badge Pin", "$Buffer_3", "$Shuffle"],
                 "Hollow Knight": ["CharmNotches"],
+                "Hollow Knight: Silksong": ["Memory Lockets"],
                 "Ori and the Blind Forest": ["AbilityCell"],
                 "Ori and the Will of the Wisps": ["Shard Slot"],
                 "TUNIC": ["Card Slot", "$Buffer_3", "$Shuffle"],
                 "Paper Mario: The Thousand-Year Door": ["Ultra Stone", "HP Plus", "HP Plus P", "FP Plus", "FP Plus P", "Power Plus", "Power Plus P", "$Shuffle"],
-                "The Minish Cap": ["Progressive Spin Scroll", "Roll Attack", "Rock Breaker", "Sword Beam", "Peril Beam", "DownThrust", "$Shuffle"]
+                "The Minish Cap": ["Progressive Spin Scroll", "Roll Attack", "Rock Breaker", "Sword Beam", "Peril Beam", "DownThrust", "$Shuffle"],
+                "Nine Sols": ["Computing Unit"]
             }
         },
         {
@@ -1192,6 +1250,7 @@
             "linklink": {
                 "Majora's Mask Recompiled": ["Deku Mask"],
                 "Hollow Knight": ["CDash", "$Shuffle"],
+                "Hollow Knight: Silksong": ["Silk Soar"],
                 "Ori and the Blind Forest": ["ChargeJump"],
                 "Ori and the Will of the Wisps": ["Launch"],
                 "Paper Mario: The Thousand-Year Door": ["Charge", "Charge P", "$Shuffle"],
@@ -1201,7 +1260,8 @@
                 "The Minish Cap": ["Dash Attack"],
                 "Kingdom Hearts": ["Dodge Roll"],
                 "Kingdom Hearts 2": ["Dodge Roll"],
-                "Kingdom Hearts Birth by Sleep": ["Thunder Roll", "Firewheel"]
+                "Kingdom Hearts Birth by Sleep": ["Thunder Roll", "Firewheel"],
+                "Nine Sols": ["Swift Runner"]
             }
         },
         {
@@ -1210,11 +1270,13 @@
             "linklink": {
                 "A Hat in Time": ["Item Magnet Badge"],
                 "Hollow Knight": ["Gathering_Swarm"],
+                "Hollow Knight: Silksong": ["Magnetite Brooch"],
                 "Ori and the Will of the Wisps": ["Magnet"],
                 "CrossCode": ["Shock"],
                 "Donkey Kong Toluca": ["Banana Radar"],
                 "Kingdom Hearts 2": ["Magnet Element"],
-                "Kingdom Hearts Birth by Sleep": ["Magnet", "Magnera", "Magnega"]
+                "Kingdom Hearts Birth by Sleep": ["Magnet", "Magnera", "Magnega"],
+                "Nine Sols": ["Pauper Jade"]
             }
         },
         {
@@ -1266,6 +1328,7 @@
                 "ANIMAL WELL": ["Key", "Key Ring", "House Key", "Office Key", "$Shuffle"],
                 "A Hat in Time": ["Time Piece", "Yarn", "$Shuffle"],
                 "Hollow Knight": ["Keys", "$Shuffle"],
+                "Hollow Knight: Silksong": ["White Key", "Key of Indolent", "Key of Apostate", "Key of Heretic", "Surgeon's Key", "Architect's Key", "Simple Keys", "Pollip Hearts", "Mossberries", "Bells", "Boss Credit: Widow", "Boss Credit: Lace (Cradle)", "$Shuffle"],
                 "Minecraft": ["Dragon Egg Shard"],
                 "Ori and the Blind Forest": ["KeyStone", "GladesKeyStone", "GrottoKeyStone", "GinsoKeyStone",
                     "SwampKeyStone", "ForlornKeyStone", "MistyKeyStone", "SorrowKeyStone", "$Shuffle"],
@@ -1284,7 +1347,8 @@
                 "Kingdom Hearts Birth by Sleep": ["Disney Town", "Mickey D-Link", "The Mysterious Tower", "Donald D-Link", "Goofy D-Link", "Radiant Garden", "Maleficent D-Link", "Never Land", "Mirage Arena", "Olympus Coliseum", "Zack D-Link", "$Shuffle"],
                 "Kingdom Hearts RE Chain of Memories": ["World Card Twilight Town", "Key to Rewards Twilight Town", "World Card Twilight Town", "Key to Rewards Twilight Town", "World Card Hollow Bastion", "Key to Rewards Hollow Bastion", "World Card Neverland", "Key to Rewards Neverland", "World Card Atlantica", "Key to Rewards Atlantica", "World Card Halloween Town", "Key to Rewards Halloween Town", "World Card Monstro", "Key to Rewards Monstro", "World Card Agrabah", "Key to Rewards Agrabah", "World Card Olympus Coliseum", "Key to Rewards Olympus Coliseum", "World Card Wonderland", "Key to Rewards Wonderland", "World Card Destiny Islands", "Key to Rewards Destiny Islands", "$Shuffle"],
                 "Kingdom Hearts": ["Hollow Bastion", "Neverland", "Atlantica", "Halloween Town", "Monstro", "Agrabah", "Olympus Coliseum", "Wonderland", "Destiny Islands", "$Shuffle"],
-                "Pokemon Black and White": ["Basement Key", "Lock Capsule", "$Shuffle"]
+                "Pokemon Black and White": ["Basement Key", "Lock Capsule", "$Shuffle"],
+                "Nine Sols": ["Thunderburst Bomb", "Homing Darts", "(Artifact) Unknown Seed", "(Artifact) GM Fertilizer", "(Artifact) The Four Treasures of the Study", "(Artifact) Portrait of Yi", "(Artifact) Kunlun Immortal Portrait", "Tianhuo Serum", "Ji's Hair", "$Shuffle"]
             }
         },
         {
@@ -1312,6 +1376,7 @@
                 "The Wind Waker": ["Ballad of Gales", "Special Charts"],
                 "A Hat in Time": ["Time Piece", "Yarn", "$Shuffle"],
                 "Hollow Knight": ["Stags", "$Shuffle"],
+                "Hollow Knight: Silksong": ["Bellway", "Ventrica", "$Shuffle"],
                 "Minecraft": ["Structure Compass (Village)", "Structure Compass (Pillager Outpost)",
                     "Structure Compass (Nether Fortress)", "Structure Compass (Bastion Remnant)",
                     "Structure Compass (End City)", "$Shuffle"],
@@ -1327,7 +1392,8 @@
                 "CrossCode": ["Wave"],
                 "Donkey Kong Country 2": ["Warp Barrels"],
                 "Donkey Kong Toluca": ["Warp Barrel"],
-                "Pokemon Black and White": ["Liberty Pass", "Maglev Pass", "S.S. Ticket", "$Shuffle"]
+                "Pokemon Black and White": ["Liberty Pass", "Maglev Pass", "S.S. Ticket", "$Shuffle"],
+                "Nine Sols": ["Root Nodes", "Elevator Access Token", "Abandoned Mines Access Token", "$Shuffle"]
             }
         },
         {
@@ -1344,6 +1410,7 @@
                 "Ship of Harkinian": ["Traps", "$Shuffle"],
                 "Skyward Sword": ["Rupoor", "Cursed Medal"],
                 "Twilight Princess": ["Trap", "$Shuffle"],
+                "Hollow Knight: Silksong": ["Traps", "$Shuffle"],
                 "A Hat in Time": ["Baby Trap", "Laser Trap", "Parade Trap", "$Shuffle"],
                 "Minecraft": ["Bee Trap"],
                 "Outer Wilds": ["Ship Damage Trap", "Audio Trap", "Nap Trap", "Ship Damage Trap", "HUD Corruption Trap",
@@ -1354,6 +1421,7 @@
                 "Kirby Nightmare in Dream Land": ["Sleep"],
                 "Kirby Super Star": ["Sleep"],
                 "The Minish Cap": ["Traps"],
+                "Nine Sols": ["Yanlao Sniper Trap", "Prison State Trap", "Perfect Parries Trap", "$Shuffle"],
                 "ULTRAKILL": ["Hard Damage", "Stamina Limiter", "Wall Jump Limiter", "Weapon Malfunction", "Radiant Aura", "Hands-Free Mode", "$Shuffle"]
             }
         },
@@ -1361,6 +1429,7 @@
             "count": 6,
             "name": "Summons",
             "linklink": {
+                "Hollow Knight: Silksong": ["Cogfly"],
                 "Kingdom Hearts 2": ["Stitch", "Peter Pan", "Genie", "$Shuffle"],
                 "Kingdom Hearts Birth by Sleep": ["Experiment 626 D-Link", "Peter Pan D-Link", "$Shuffle"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Tinker Bell", "Card Set Dumbo", "Card Set Bambi", "Card Set Genie", "Card Set Simba", "$Shuffle"],
