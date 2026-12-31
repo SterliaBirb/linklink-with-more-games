@@ -60,7 +60,8 @@
                 "Ori and the Blind Forest": {"description": "Ori and the Blind Forest", "$ref": "#/definitions/linklink_list"},
                 "Ori and the Will of the Wisps": {"description": "Ori and the Will of the Wisps", "$ref": "#/definitions/linklink_list"},
                 "Outer Wilds": {"description": "Outer Wilds", "$ref": "#/definitions/linklink_list"},
-                "TUNIC": {"description": "TUNIC", "$ref": "#/definitions/linklink_list"}
+                "TUNIC": {"description": "TUNIC", "$ref": "#/definitions/linklink_list"},
+                "West of Loathing": {"description": "West of Loathing", "$ref": "#/definitions/linklink_list"}
             },
             "patternProperties": {
                 "^.*$": {

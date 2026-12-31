@@ -55,11 +55,12 @@
                 "Kingdom Hearts Birth by Sleep": ["Sonic Blade", "Ars Arcanum", "Strike Raid", "Ragnarok", "Zantetsuken", "$Shuffle"],
                 "Kingdom Hearts RE Chain of Memories": ["Sleight Sonic Blade", "Sleight Ars Arcanum", "Sleight Strike Raid", "Sleight Ragnarok", "Sleight Zantetsuken", "$Shuffle"],
                 "Nine Sols": ["Shadow Strike", "Enhanced Blade"],
-                "ULTRAKILL": ["Revolver - Piercer", "Revolver - Marksman", "Revolver - Sharpshooter", "Revolver - Standard", "Revolver - Alternate"]
+                "ULTRAKILL": ["Revolver - Piercer", "Revolver - Marksman", "Revolver - Sharpshooter", "Revolver - Standard", "Revolver - Alternate"],
+                "West of Loathing": ["Pickaxe", "Crowbar", "Monkey Wrench", "Mushroom Plucking Pliers", "$Shuffle"]
             }
         },
         {
-            "count": 2,
+            "count": 3,
             "name": "Special Weapon or Tool",
             "linklink": {
                 "A Link Between Worlds": ["Progressive Sword"],
@@ -96,11 +97,12 @@
                 "Kingdom Hearts 2": ["Scan", "Aerial Recovery", "$Shuffle"],
                 "Kingdom Hearts Birth by Sleep": ["Aerial Recovery"],
                 "Nine Sols": ["Enhanced Talisman"],
-                "ULTRAKILL": ["Shotgun - Alternate", "Shotgun - Standard", "Nailgun - Alternate", "Nailgun - Standard"]
+                "ULTRAKILL": ["Shotgun - Alternate", "Shotgun - Standard", "Nailgun - Alternate", "Nailgun - Standard"],
+                "West of Loathing": ["Progressive El Vibrato Device"]
             }
         },
         {
-            "count": 3,
+            "count": 8,
             "name": "Shield",
             "linklink": {
                 "The Legend of Zelda": ["Magical Shield"],
@@ -134,11 +136,12 @@
                 "Kingdom Hearts Birth by Sleep": ["Aero", "Aerora", "Aeroga"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Aero", "Sleight Aerora", "Sleight Aeroga"],
                 "Nine Sols": ["Unbounded Counter"],
-                "ULTRAKILL": ["Feedbacker", "Knuckleblaster"]
+                "ULTRAKILL": ["Feedbacker", "Knuckleblaster"],
+                "West of Loathing": ["Advanced Cow Punchin'"]
             }
         },
         {
-            "count": 3,
+            "count": 8,
             "name": "Fire Magic",
             "linklink": {
                 "A Link Between Worlds": ["Fire Rod", "Fire Rod Upgrade"],
@@ -181,11 +184,12 @@
                 "Kingdom Hearts Birth by Sleep": ["Fire", "Fira", "Firaga"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Fire", "Sleight Fira", "Sleight Firaga"],
                 "Nine Sols": ["Qi Blade Jade"],
-                "ULTRAKILL": ["Shotgun - Core Eject", "Shotgun - Pump Charge", "Shotgun - Sawed-On"]
+                "ULTRAKILL": ["Shotgun - Core Eject", "Shotgun - Pump Charge", "Shotgun - Sawed-On"],
+                "West of Loathing": ["Modern Snake Oiler"]
             }
         },
         {
-            "count": 3,
+            "count": 8,
             "name": "Ice Magic",
             "linklink": {
                 "A Link Between Worlds": ["Ice Rod", "Ice Rod Upgrade"],
@@ -216,7 +220,8 @@
                 "Kingdom Hearts 2": ["Blizzard Element"],
                 "Kingdom Hearts Birth by Sleep": ["Blizzard", "Blizzara", "Blizzaga"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Blizzard", "Sleight Blizzara", "Sleight Blizzaga"],
-                "Nine Sols": ["Stasis Jade"]
+                "Nine Sols": ["Stasis Jade"],
+                "West of Loathing": ["Advanced Beancraft"]
             }
         },
         {
@@ -382,7 +387,8 @@
                 "Kirby Super Star": ["Mike"],
                 "Soul Blazer": ["Harp String"],
                 "The Minish Cap": ["Ocarina"],
-                "Nine Sols": ["(Artifact) Ancient Sheet Music"]
+                "Nine Sols": ["(Artifact) Ancient Sheet Music"],
+                "West of Loathing": ["Spooky Lullaby Sheet Music", "Blank Sheet Music"]
             }
         },
         {
@@ -608,11 +614,12 @@
                 "Paper Mario: The Thousand-Year Door": ["Progressive Hammer"],
                 "Kirby Nightmare in Dream Land": ["Hammer"],
                 "Kirby Super Star": ["Hammer"],
-                "Nine Sols": ["Charged Strike"]
+                "Nine Sols": ["Charged Strike"],
+                "West of Loathing": ["Hammer"]
             }
         },
         {
-            "count": 5,
+            "count": 8,
             "name": "Bottle",
             "linklink": {
                 "A Link Between Worlds": ["Premium Milk", "Bottle"],
@@ -640,7 +647,8 @@
                 "Kingdom Hearts": ["Progressive Cure"],
                 "Kingdom Hearts 2": ["Cure Element"],
                 "Kingdom Hearts Birth by Sleep": ["Cure", "Cura", "Curaga"],
-                "Kingdom Hearts RE Chain of Memories": ["Card Set Cure", "Sleight Cura", "Sleight Curaga"]
+                "Kingdom Hearts RE Chain of Memories": ["Card Set Cure", "Sleight Cura", "Sleight Curaga"],
+                "West of Loathing": ["Drugs", "Decent Booze", "Cheap Booze", "Decent Whiskey x2", "Jar Of Moonshine", "$Shuffle"]
             }
         },
         {
@@ -671,7 +679,8 @@
                 "Kingdom Hearts 2": ["Thunder Element"],
                 "Kingdom Hearts Birth by Sleep": ["Thunder", "Thundara", "Thundaga"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Thunder", "Sleight Thundara", "Sleight Thundaga"],
-                "Nine Sols": ["Mystic Nymph: Scout Mode"]
+                "Nine Sols": ["Mystic Nymph: Scout Mode"],
+                "West of Loathing": ["El Vibrato Rod"]
             }
         },
         {
@@ -694,7 +703,8 @@
                 "The Minish Cap": ["Mole Mitts", "Dig Butterfly"],
                 "Pokemon Crystal": ["TM08 Rock Smash"],
                 "Pokemon Emerald": ["HM06 Rock Smash"],
-                "Pokemon Black and White": ["TM94 Rock Smash"]
+                "Pokemon Black and White": ["TM94 Rock Smash"],
+                "West of Loathing": ["Shovel"]
             }
         },
         {
@@ -725,7 +735,8 @@
                 "The Minish Cap": ["Pegasus Boots"],
                 "Kingdom Hearts 2": ["Quick Run"],
                 "Kingdom Hearts Birth by Sleep": ["Air Slide", "Ice Slide", "$Shuffle"],
-                "Nine Sols": ["Air Dash"]
+                "Nine Sols": ["Air Dash"],
+                "West of Loathing": ["Perfect Cup Of Coffee", "Fancy Coffee", "Running Boots", "$Shuffle"]
             }
         },
         {
@@ -781,7 +792,8 @@
                 "Links Awakening DX": ["Magic Powder"],
                 "The Legend of Zelda - Oracle of Ages": ["Fairy Powder"],
                 "SMZ3": ["Powder"],
-                "Paper Mario: The Thousand-Year Door": ["Spite Pouch"]
+                "Paper Mario: The Thousand-Year Door": ["Spite Pouch"],
+                "West of Loathing": ["Stardust"]
             }
         },
         {
@@ -799,11 +811,12 @@
                 "TUNIC": ["Hero Relic - MP"],
                 "Paper Mario: The Thousand-Year Door": ["Mushroom", "Super Shroom", "Ultra Shroom", "Life Shroom", "$Shuffle"],
                 "Soul Blazer": ["Mushroom Shoes"],
-                "The Minish Cap": ["Wakeup Mushroom"]
+                "The Minish Cap": ["Wakeup Mushroom"],
+                "West of Loathing": ["Lactarius Dirtihippica mushroom x4"]
             }
         },
         {
-            "count": 15,
+            "count": 25,
             "name": "Key Items",
             "linklink": {
                 "A Link to the Past": ["Moon Pearl"],
@@ -841,7 +854,11 @@
                 "Kingdom Hearts 2": ["Slide Dash"],
                 "Kingdom Hearts Birth by Sleep": ["Sliding Dash", "Blitz", "$Shuffle"],
                 "Kingdom Hearts RE Chain of Memories": ["Sleight Sliding Dash", "Sleight Blitz", "$Shuffle"],
-                "Nine Sols": ["Sol Seals", "$Shuffle"]
+                "Nine Sols": ["Sol Seals", "$Shuffle"],
+                "West of Loathing": ["A Year's Supply Of Dynamite", "El Vibrato Model Bridge", "El Vibrato Crown", "Gold Tooth Crown", "The Necromancer's Crown",
+                    "Turnip Crown", "Breadwood Bread Bowl x5", "Overdue Breadwood Book", "Forty Loaves Of Bread", "Half A Ton Of Yeast", "Breadwood's Missing Mail",
+                    "NE North Central Logging Permit", "Honey Jelly Bean", "Robe Receipt", "Cryptic Note About Ley Lines", "Burned Scroll", "Discipline Slip",
+                    "Sticky Note", "$Shuffle"]
             }
         },
         {
@@ -883,7 +900,8 @@
                 "Kingdom Hearts": ["Progressive Stop"],
                 "Kingdom Hearts Birth by Sleep": ["Stop", "Stopra", "Stopga"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Stop", "Sleight Stopra", "Sleight Stopga"],
-                "Nine Sols": ["Enhanced Qi Blast", "Progressive Full Control", "Progressive Water Flow", "$Shuffle"]
+                "Nine Sols": ["Enhanced Qi Blast", "Progressive Full Control", "Progressive Water Flow", "$Shuffle"],
+                "West of Loathing": ["Progressive Nex-Mex Skillbook"]
             }
         },
         {
@@ -982,7 +1000,8 @@
                 "Pokemon Red and Blue": ["Coin Case", "Card Key", "$Shuffle"],
                 "Pokemon Black and White": ["Blue Card"],
                 "Soul Blazer": ["a pass"],
-                "The Minish Cap": ["Carlov Medal"]
+                "The Minish Cap": ["Carlov Medal"],
+                "West of Loathing": ["English-Goblintongue Dictionary"]
             }
         },
         {
@@ -1055,11 +1074,12 @@
                 "Kingdom Hearts": ["Torn Page"],
                 "Kingdom Hearts 2": ["Torn Page"],
                 "Kingdom Hearts RE Chain of Memories": ["Key to Rewards Traverse Town", "Key to Rewards Castle Oblivion",
-                    "World Card 100 Acre Wood"]
+                    "World Card 100 Acre Wood"],
+                "West of Loathing": ["Kellogg Ranch Brochure", "Mushroom Map", "Comedy Flier", "Letter To Roy Bean", "$Shuffle"]
             }
         },
         {
-            "count": 2,
+            "count": 4,
             "name": "Book",
             "linklink": {
                 "The Legend of Zelda": ["Book of Magic"],
@@ -1077,7 +1097,8 @@
                 "TUNIC": ["Pages", "$Shuffle"],
                 "Paper Mario: The Thousand-Year Door": ["Goldbob Guide", "Ragged Diary", "$Shuffle"],
                 "The Minish Cap": ["Books"],
-                "Nine Sols": ["(Artifact) Legend of the Porky Heroes"]
+                "Nine Sols": ["(Artifact) Legend of the Porky Heroes"],
+                "West of Loathing": ["Beans Illustrated", "Burned Leatherworking Manual", "Mycology, Yourcology", "Percussive Maintenance", "$Shuffle"]
             }
         },
         {
@@ -1106,7 +1127,8 @@
                 "Donkey Kong Toluca": ["Banana Extractinator"],
                 "Soul Blazer": ["Lucky Blade"],
                 "The Minish Cap": ["Big Wallet"],
-                "Nine Sols": ["Recyclables", "$Shuffle"]
+                "Nine Sols": ["Recyclables", "$Shuffle"],
+                "West of Loathing": ["5000 Meat"]
             }
         },
         {
@@ -1140,7 +1162,8 @@
                 "Donkey Kong Toluca": ["Backup DK Barrel"],
                 "Kirby Nightmare in Dream Land": ["Vitality"],
                 "The Minish Cap": ["Heart Container"],
-                "Nine Sols": ["Poisons", "Pipe Upgrade", "Pipe Vial", "$Shuffle"]
+                "Nine Sols": ["Poisons", "Pipe Upgrade", "Pipe Vial", "$Shuffle"],
+                "West of Loathing": ["1000 Meat", "Progressive Jellybean", "$Shuffle"]
             }
         },
         {
@@ -1159,7 +1182,8 @@
                 "Paper Mario: The Thousand-Year Door": ["Whacka Bump", "Life Shroom", "Ultra Shroom", "Jammin' Jelly", "Jelly Ultra", "Chuckola Cola", "$Shuffle"],
                 "CrossCode": ["SP Upgrade"],
                 "Donkey Kong Country 2": ["1-Up Balloon"],
-                "Nine Sols": ["Qi Boost"]
+                "Nine Sols": ["Qi Boost"],
+                "West of Loathing": ["Progressive El Vibrato Cylinder", "El Vibrato Cross"]
             }
         },
         {
@@ -1208,7 +1232,8 @@
                 "Donkey Kong Toluca": ["Progressive Vehicle"],
                 "Kirby Nightmare in Dream Land": ["UFO"],
                 "Kirby Super Star": ["Jet"],
-                "Soul Blazer": ["a mobile key"]
+                "Soul Blazer": ["a mobile key"],
+                "West of Loathing": ["Ghost Coach To Gun Manor"]
             }
         },
         {
@@ -1349,6 +1374,10 @@
                 "Kingdom Hearts": ["Hollow Bastion", "Neverland", "Atlantica", "Halloween Town", "Monstro", "Agrabah", "Olympus Coliseum", "Wonderland", "Destiny Islands", "$Shuffle"],
                 "Pokemon Black and White": ["Basement Key", "Lock Capsule", "$Shuffle"],
                 "Nine Sols": ["Thunderburst Bomb", "Homing Darts", "(Artifact) Unknown Seed", "(Artifact) GM Fertilizer", "(Artifact) The Four Treasures of the Study", "(Artifact) Portrait of Yi", "(Artifact) Kunlun Immortal Portrait", "Tianhuo Serum", "Ji's Hair", "$Shuffle"]
+                "West of Loathing": ["Key Fragment 1", "Key Fragment 2", "Key Fragment 3", "Key To P.O. Box 114", "Key To P.O. Box 441", "Key-Shaped El Vibrato Device",
+                    "Buffalo Pile Locker Key", "Chuck's Key", "Gun Manor Carriage House Key", "Gun Manor Guest Room Key", "Gustavson Gulch Treasure Cave Key",
+                    "Gustavson Gulch Treasure Cave Key (Spare)", "Jumbleneck Mine Elevator Key", "Kellogg Ranch Keyring", "Tannery Back Door Key", "Tannery St. Rage Key",
+                    "Locks And How To Pick Them", "Get Crackin': A Guide To Modern Safes", "$Buffer_10", "$Shuffle"]
             }
         },
         {
@@ -1393,7 +1422,9 @@
                 "Donkey Kong Country 2": ["Warp Barrels"],
                 "Donkey Kong Toluca": ["Warp Barrel"],
                 "Pokemon Black and White": ["Liberty Pass", "Maglev Pass", "S.S. Ticket", "$Shuffle"],
-                "Nine Sols": ["Root Nodes", "Elevator Access Token", "Abandoned Mines Access Token", "$Shuffle"]
+                "Nine Sols": ["Root Nodes", "Elevator Access Token", "Abandoned Mines Access Token", "$Shuffle"],
+                "West of Loathing": ["Progressive Region Unlock", "Comfortable Saddle", "Horse's Nose Plugs", "Rubber Horse Shoes", "Horse's Anti-Neigh-Cromancy Amulet",
+                    "Horse's Cool Shades", "Horse's H.O.R.S.E Badge (Horses Organization of Real Safety Enthusiests)", "Horse's Hoarse Throat Spray"]
             }
         },
         {
@@ -1434,7 +1465,8 @@
                 "Kingdom Hearts Birth by Sleep": ["Experiment 626 D-Link", "Peter Pan D-Link", "$Shuffle"],
                 "Kingdom Hearts RE Chain of Memories": ["Card Set Tinker Bell", "Card Set Dumbo", "Card Set Bambi", "Card Set Genie", "Card Set Simba", "$Shuffle"],
                 "Kingdom Hearts": ["Tinker Bell", "Dumbo", "Bambi", "Genie", "Simba", "$Shuffle"],
-                "Pokemon Black and White": ["Light Stone", "Dark Stone", "$Shuffle"]
+                "Pokemon Black and White": ["Light Stone", "Dark Stone", "$Shuffle"],
+                "West of Loathing": ["Whining El Vibrato Object"]
             }
         }
     ]
